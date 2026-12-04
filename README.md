@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/news-image-20261203/muhamadfajar160299-ctrl/makefun-entry-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/muhamadfajar160299-ctrl/makefun-entry-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
-Entry for [Sum up 3 December's world news in one image](https://make.fun/bounty/news-image-20261203) — a dense front-page image of Thursday 3 December 2026: Russian strikes kill 25 across Ukraine, the court upholds a 5-year term for Kim Keon Hee, and November is the first month above 2°C, plus 11 more stories, a map, a stats row and a DATE CHECK box.
+Entry for [Sum up 3 December's world news in one image](https://make.fun/bounty/news-image-20261203) — a dense front-page image of Thursday 3 December 2026: Russian strikes kill 25 across Ukraine, the court upholds a 5-year term for Kim Keon Hee, and November is the first month above 2°C, plus 12 more stories, a map, a stats row and a DATE CHECK box.
 
 ## The image
 
-`entry.png` (1024×1024) is a flat-vector newspaper front page drawn with PIL: masthead, UTC strip, 3 hero stories, 11 cards, TONIGHT box, stats row, a 13-pin world map, an 18-item ALSO list and a DATE CHECK that keeps 1–2 December events out of the day's news. Every story carries its source and a certainty tag (OFFICIAL / CONFIRMED / REPORTED / CLAIM / FORECAST).
+`entry.png` (1024×1024) is a flat-vector newspaper front page drawn with PIL: masthead, stats row, 3 hero stories, 12 cards, a 14-pin world map, a 14-item ALSO list and a DATE CHECK that keeps 1–2 December events out of the day's news. Every story carries its source and a certainty tag (OFFICIAL / CONFIRMED / REPORTED / CLAIM / FORECAST).
 
 ## How it is made
 
